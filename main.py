@@ -53,6 +53,7 @@ def read_root():
 
 
 
+
 def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security_scheme)):
     token = credentials.credentials
 
