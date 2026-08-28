@@ -59,9 +59,10 @@ def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(securit
 
 
     try:
-        
+
         user_response = supabase.auth.get_user(token)
         return user_response.user
+    
     except Exception:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
