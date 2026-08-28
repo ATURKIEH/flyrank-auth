@@ -52,6 +52,7 @@ def read_root():
     return {'message': 'Fast API running on 8000 and SUPA on 3000'}
 
 
+
 def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security_scheme)):
     token = credentials.credentials
 
